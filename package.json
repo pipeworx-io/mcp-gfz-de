@@ -1,0 +1,33 @@
+{
+  "name": "@pipeworx/mcp-gfz-de",
+  "version": "0.1.0",
+  "description": "GFZ GEOFON pack. Global earthquake catalogue from the GEOFON programme of the GFZ German Research Centre for Geosciences.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./tools.json": "./tools.json",
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "mcp-gfz-de": "bin/cli.js"
+  },
+  "files": ["bin/", "lib/", "tools.json", "server.json"],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["mcp", "mcp-server", "model-context-protocol", "pipeworx", "gfz-de"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pipeworx-io/mcp-gfz-de.git"
+  },
+  "mcpName": "io.github.pipeworx-io/gfz-de",
+  "pipeworx": {
+    "mode": "gateway",
+    "slug": "gfz-de",
+    "gatewaySlug": "gfz-de",
+    "sourceHash": "v1-9080c6f1ec52846d7a60abbdf849972fc79b01ed39b6fddca273b933b7a999dd",
+    "sourceCommit": "cea71c2e99cb06876c9be9ab6ad46d3f3e2d245b"
+  }
+}

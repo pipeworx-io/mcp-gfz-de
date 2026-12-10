@@ -1,0 +1,40 @@
+[
+  {
+    "name": "gfz_earthquakes",
+    "description": "List earthquakes from the GFZ GEOFON catalogue, newest first, filtered by minimum magnitude, date range and optional bounding box: time, magnitude, depth, region. Source: GFZ German Research Centre for Geosciences (GEOFON).",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "min_magnitude": {
+          "type": "number",
+          "description": "Minimum magnitude (default 5)."
+        },
+        "start": {
+          "type": "string",
+          "description": "Start date YYYY-MM-DD. Default 30 days ago."
+        },
+        "end": {
+          "type": "string",
+          "description": "End date YYYY-MM-DD. Default now."
+        },
+        "min_latitude": {
+          "type": "number"
+        },
+        "max_latitude": {
+          "type": "number"
+        },
+        "min_longitude": {
+          "type": "number"
+        },
+        "max_longitude": {
+          "type": "number"
+        },
+        "limit": {
+          "type": "number",
+          "description": "Max events (default 20, max 200)."
+        }
+      },
+      "required": []
+    }
+  }
+]
